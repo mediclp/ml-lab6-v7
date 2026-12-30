@@ -12,7 +12,7 @@ def download():
         ds = openml.datasets.get_dataset(37)
         df, _, _, _ = ds.get_data(dataset_format="dataframe", target=None)
     except Exception as error:
-        # Если API недоступен, берём тот же файл с сайта OpenML.
+        # Если API недоступен, беру тот же файл с сайта OpenML.
         print("Перехожу на ARFF:", type(error).__name__)
         from io import StringIO
         import requests
